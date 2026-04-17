@@ -1,0 +1,27 @@
+---
+description: Met a jour le README.md a chaque fin d'implementation d'une user story
+globs: README.md
+alwaysApply: true
+---
+
+# Mise a jour du README apres chaque User Story
+
+Quand tu termines l'implementation d'une user story (US), mets a jour `README.md` **avant** de marquer la tache comme terminee.
+
+## Quoi mettre a jour
+
+1. **Section "Fonctionnalites implementees"** : cocher `[x]` les nouvelles fonctionnalites correspondant a l'US terminee, ou ajouter de nouvelles lignes si necessaire.
+
+2. **Section "Prochaines etapes"** : deplacer les items termines vers la section implementee et mettre a jour les items restants.
+
+3. **Section "Structure du projet"** : si de nouveaux dossiers ou fichiers importants ont ete crees, les ajouter a l'arborescence.
+
+4. **Section "Base de donnees"** : si une nouvelle migration SQL a ete creee, l'ajouter a la liste des migrations.
+
+## Regles
+
+- Ne pas modifier les sections "Stack technique", "Demarrage rapide" ou "Configuration" sauf si la stack change.
+- Garder les descriptions courtes et factuelles (pas de marketing).
+- Utiliser des checkboxes `[x]` pour les fonctionnalites implementees, `[ ]` pour les prochaines etapes.
+- Grouper les fonctionnalites par phase/epic.
+- Si une nouvelle phase est entierement terminee, ajouter un nouveau bloc `### Phase N` dans les fonctionnalites.
